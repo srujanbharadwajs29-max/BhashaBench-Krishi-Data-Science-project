@@ -1,0 +1,9 @@
+Language,Feature_Config,CV_Accuracy,CV_Macro_F1
+English,1. Question Only (Word 1-gram),0.4869,0.4272
+English,2. Question + Options (Word 1-gram),0.5356,0.4871
+English,3. Question + Options (Word 1-2 gram),0.5608,0.5077
+English,4. Word (1-2) + Char (3-5) Union,0.5839,0.5351
+Hindi,1. Question Only (Word 1-gram),0.6222,0.4096
+Hindi,2. Question + Options (Word 1-gram),0.7072,0.5047
+Hindi,3. Question + Options (Word 1-2 gram),0.7053,0.497
+Hindi,4. Word (1-2) + Char (3-5) Union,0.7382,0.5215

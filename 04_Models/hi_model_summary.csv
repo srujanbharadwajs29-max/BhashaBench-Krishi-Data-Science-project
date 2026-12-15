@@ -1,0 +1,7 @@
+Language,Model,CV_Accuracy,CV_Macro_F1,Test_Accuracy,Test_Macro_F1,Test_Weighted_F1,Time_Sec
+Hindi,LinearSVC_Balanced,0.7332,0.5273,0.7099,0.5701,0.7064,5.67
+Hindi,LogisticRegression_Balanced,0.7067,0.5225,0.6807,0.5464,0.6805,13.34
+Hindi,ComplementNB,0.7254,0.4786,0.6898,0.5246,0.6806,4.98
+Hindi,LinearSVC_Standard,0.7268,0.4424,0.7172,0.4518,0.6933,5.55
+Hindi,MultinomialNB,0.6967,0.3339,0.6606,0.3036,0.6187,4.63
+Hindi,LogisticRegression_Standard,0.6921,0.326,0.6642,0.3023,0.62,16.7

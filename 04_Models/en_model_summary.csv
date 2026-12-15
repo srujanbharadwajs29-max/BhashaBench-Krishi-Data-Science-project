@@ -1,0 +1,7 @@
+Language,Model,CV_Accuracy,CV_Macro_F1,Test_Accuracy,Test_Macro_F1,Test_Weighted_F1,Time_Sec
+English,LogisticRegression_Balanced,0.5501,0.5226,0.5615,0.5372,0.5562,165.71
+English,LinearSVC_Balanced,0.5805,0.5364,0.585,0.5343,0.5796,51.16
+English,LinearSVC_Standard,0.5997,0.5071,0.6109,0.529,0.5955,49.48
+English,ComplementNB,0.5937,0.4857,0.6022,0.4829,0.5745,33.02
+English,LogisticRegression_Standard,0.5733,0.4325,0.5854,0.455,0.5615,274.44
+English,MultinomialNB,0.4878,0.2329,0.5076,0.2652,0.4572,33.14

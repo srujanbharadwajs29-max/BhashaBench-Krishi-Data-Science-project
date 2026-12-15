@@ -1,0 +1,51 @@
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook Checkpoints & Runtime
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+.ipython/
+
+# Temporary, Log, Backup & OS Files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credentials, Secrets & Keys
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.secret
+*credentials*
+*secret*
+*token*
+.pypirc
+.netrc
+
+# Local IDE State (keep .vscode/settings.json if desired, or ignore personal IDE caches)
+.vscode/*
+!.vscode/settings.json
+
+# Reports and Presentation (kept locally, excluded from Git)
+06_Reports_and_Presentation/

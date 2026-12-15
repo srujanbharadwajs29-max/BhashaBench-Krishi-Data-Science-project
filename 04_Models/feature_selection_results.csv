@@ -1,0 +1,9 @@
+Language,Top_K_Features,CV_Accuracy,CV_Macro_F1
+English,3000,0.439,0.425
+English,10000,0.5193,0.4923
+English,25000,0.5684,0.5295
+English,all,0.5839,0.5351
+Hindi,2000,0.682,0.4989
+Hindi,5000,0.7044,0.5187
+Hindi,15000,0.7254,0.5138
+Hindi,all,0.7382,0.5215

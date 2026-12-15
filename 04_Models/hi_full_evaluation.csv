@@ -1,0 +1,7 @@
+Language,Model,Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_Precision,Weighted_Recall,Weighted_F1
+Hindi,LinearSVC_Balanced,0.7099,0.5756,0.5748,0.5701,0.7109,0.7099,0.7064
+Hindi,LogisticRegression_Balanced,0.6807,0.5419,0.5611,0.5464,0.6879,0.6807,0.6805
+Hindi,ComplementNB,0.6898,0.6102,0.4885,0.5246,0.6926,0.6898,0.6806
+Hindi,LinearSVC_Standard,0.7172,0.6418,0.3957,0.4518,0.7251,0.7172,0.6933
+Hindi,MultinomialNB,0.6606,0.3801,0.2778,0.3036,0.6376,0.6606,0.6187
+Hindi,LogisticRegression_Standard,0.6642,0.4105,0.2637,0.3023,0.6651,0.6642,0.62
